@@ -10,4 +10,5 @@
 
 # 会员卡相关
 
+[绑定会员卡]（https://github.com/fxlysm/querstion/wiki/%E6%9F%A5%E8%AF%A2%E4%BC%9A%E5%91%98%E5%8D%A1%EF%BC%88%E7%BB%91%E5%8D%A1%EF%BC%89）
 
