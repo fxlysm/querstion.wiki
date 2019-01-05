@@ -1,10 +1,22 @@
 # 规则
 
-###  支付
+## 电影卡规则
+###  峰鸟卡规则
+
+    2D用一张电影卡票价不能超过50元，   
+    3D用两张电影卡票价不能超过90元，  
+     IMAX用三张电影卡票价不能超过135元
+
+> select p.film_format as '影片属性(1.2D;2.IMAX_2D;3.3D;4.IMAX_3D;)',p.max_price ,p.vouchers_scope_id ,s.vouchers_scope_name  from  pay_vouchers_scope_max_price p ,pay_vouchers_scope s where p.vouchers_scope_id='1' and s.vouchers_scope_id=p.vouchers_scope_id
+
+
+## 其它规则
+
+###  支付相关
     1. 券支付时，在出票成功前属于冻结状态，出票失败则自动释放券返回用户
     2. 电影卡支付，在支付成功时即扣除次数
 
-###  退款
+###  退款相关
 
     1. 针对券退款 ，直接于后台中点击 退款 【退钱不退券】
     2. 针对电影卡，退款前，需将订单修改为出票成功 点击退款 ，会将卡与钱都会退至用户
