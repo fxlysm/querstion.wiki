@@ -1,3 +1,22 @@
+# 范围
+
+147服务器 ：
+
+### payCenter
+     1. 支付相关
+     2. 绑定会员卡
+     3.开通会员卡
+### ticketCenter
+     1.订单相关
+
+###  confirmOrderProcessTask
+     1.订单出票
+
+65服务器 ：
+### payCenter
+     1. 会员支付相关
+
+
 # 规则
 
 ## 电影卡规则
