@@ -65,3 +65,4 @@
 
 [绑定电影卡](https://github.com/fxlysm/querstion/wiki/%E6%9F%A5%E8%AF%A2%E4%BC%9A%E5%91%98%E5%8D%A1%EF%BC%88%E7%BB%91%E5%8D%A1%EF%BC%89)
 
+[影院暂未开通渠道会员卡功能](https://github.com/fxlysm/querstion/wiki/%E5%8F%8D%E9%A6%88%E7%BA%BF%E4%B8%8A%E7%BB%91%E5%AE%9A%E5%90%8E%E6%97%A0%E6%B3%95%E8%AF%BB%E5%8F%96%E5%88%B0%E4%BC%9A%E5%91%98%E4%BB%B7)
